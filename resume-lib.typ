@@ -1,9 +1,8 @@
-#import "@preview/simple-technical-resume:0.1.1": resume, custom-title, skills, education-heading
+#import "@preview/simple-technical-resume:0.1.1": *
 
 // Re-export unchanged functions
 #let resume = resume
 #let custom-title = custom-title
-#let skills = skills
 #let education-heading = education-heading
 
 // period_worked is not exported by the package, so define it locally
@@ -39,11 +38,11 @@
     )
   }
   // (b) visible gap before bullets, larger than between-bullet spacing
-  v(0.5em)
+  v(0em)
   if body != [] {
     // (c) within-bullet line-wrap tighter than between-bullet spacing
-    //     par(leading: 0.3em ≈ 3.3pt) < list(spacing: 5pt)
-    set par(leading: 0.3em)
+    //     par(leading: 0.35em ≈ 3.7pt) < list(spacing: 5pt)
+    set par(leading: 0.35em)
     set list(indent: 0.5em, spacing: 5pt)
     body
   }
