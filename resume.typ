@@ -48,7 +48,7 @@
     datetime(year: 2021, month: 1, day: 18),
     datetime(year: 2026, month: 5, day: 15),
   )[
-    - SME for API endpoint optimization in a team of 7 developers
+    - SME for API endpoint optimization in a Agile Scrum team of 7 developers
     - Implemented SSO/SCIM with Okta and Microsoft Entra, including a cross-org identity model giving one user independent roles across client orgs
     - Mitigated OWASP vulnerabilities flagged by external security audit
     - Cut API response times and query counts \~70% via endpoint restructuring and ORM query optimization
